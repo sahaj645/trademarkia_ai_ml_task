@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  semantic-search:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+    volumes:
+      # Optional: mount local data to persist index between rebuilds
+      - ./data:/app/data

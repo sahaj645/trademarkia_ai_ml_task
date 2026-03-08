@@ -1,0 +1,35 @@
+# Core API
+fastapi
+uvicorn[standard]
+pydantic
+
+# ML / Embeddings
+sentence-transformers
+torch
+
+# Vector Store
+faiss-cpu
+
+# Fuzzy Clustering
+scikit-fuzzy
+scikit-learn
+
+# Data Processing
+numpy
+pandas
+
+# Visualization (notebook)
+matplotlib
+seaborn
+
+# Notebook
+jupyter
+nbformat
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Benchmarking
+requests
